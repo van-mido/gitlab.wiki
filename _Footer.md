@@ -1,1 +1,1 @@
-[sgainter.com](http://sgainter.com) - [gitlab] (https://github.com/van-mido/gitlab)
+[sgainter.com](http://sgainter.com) - [gitlab](https://github.com/van-mido/gitlab)
